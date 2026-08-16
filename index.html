@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Edge — Competitive Advantage Activity | AP Business with Personal Finance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-950:#050E1D;
+  --navy-900:#08152B;
+  --navy-800:#0F2340;
+  --navy-700:#173253;
+  --navy-600:#204268;
+  --gold:#C8A44D;
+  --gold-bright:#E8C874;
+  --gold-dim:rgba(200,164,77,.28);
+  --cream:#F2EDE3;
+  --slate:#9DB0C7;
+  --slate-dim:#6D82A0;
+  --green:#5FB08A;
+  --rose:#D2726A;
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'IBM Plex Sans',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--navy-950);
+  background-image:
+    radial-gradient(ellipse 900px 500px at 15% -5%, rgba(32,66,104,.55), transparent 60%),
+    radial-gradient(ellipse 700px 400px at 92% 8%, rgba(200,164,77,.10), transparent 62%);
+  background-attachment:fixed;
+  color:var(--cream);
+  font-family:var(--sans);
+  font-weight:300;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:80px;
+}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+
+/* ---------- Header ---------- */
+header{padding:54px 0 30px;border-bottom:1px solid var(--gold-dim)}
+.eyebrow{
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--gold);display:flex;gap:14px;align-items:center;flex-wrap:wrap;
+}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--gold-dim);min-width:30px}
+h1{
+  font-family:var(--serif);font-weight:900;font-size:clamp(2.4rem,7vw,4.4rem);
+  line-height:.98;letter-spacing:-.02em;margin:20px 0 6px;
+}
+h1 em{font-style:italic;font-weight:500;color:var(--gold-bright)}
+.subtitle{color:var(--slate);font-size:1.02rem;max-width:60ch}
+.meta-row{
+  display:flex;gap:26px;flex-wrap:wrap;margin-top:24px;
+  font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;color:var(--slate-dim);text-transform:uppercase;
+}
+.meta-row span b{color:var(--cream);font-weight:500}
+
+/* ---------- Progress rail ---------- */
+.rail{
+  position:sticky;top:0;z-index:60;background:rgba(5,14,29,.93);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--gold-dim);margin-bottom:44px;
+}
+.rail-inner{display:flex;gap:4px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.rail-inner::-webkit-scrollbar{display:none}
+.rail a{
+  flex:1;min-width:150px;text-decoration:none;padding:9px 13px;border-radius:3px;
+  border:1px solid transparent;transition:.2s;display:block;
+}
+.rail a:hover,.rail a:focus-visible{border-color:var(--gold-dim);background:rgba(200,164,77,.06);outline:none}
+.rail .n{font-family:var(--mono);font-size:.62rem;letter-spacing:.18em;color:var(--gold);display:block}
+.rail .t{font-size:.86rem;color:var(--cream);font-weight:400;white-space:nowrap}
+.bar{height:2px;background:var(--navy-700)}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-bright));transition:width .5s ease}
+
+/* ---------- Sections ---------- */
+section{margin-bottom:64px;scroll-margin-top:86px}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:8px;flex-wrap:wrap}
+.sec-num{
+  font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;color:var(--navy-950);
+  background:var(--gold);padding:4px 10px;border-radius:2px;font-weight:600;white-space:nowrap;
+}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.1;letter-spacing:-.01em}
+.timebox{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:var(--slate-dim);text-transform:uppercase;margin-left:auto}
+.lead{color:var(--slate);margin:12px 0 26px;max-width:72ch}
+.lead strong{color:var(--cream);font-weight:500}
+
+.card{
+  background:linear-gradient(160deg,rgba(15,35,64,.85),rgba(8,21,43,.9));
+  border:1px solid var(--navy-700);border-radius:5px;padding:26px;margin-bottom:18px;
+}
+.card.gold{border-color:var(--gold-dim)}
+.label{
+  font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:9px;display:block;
+}
+
+/* ---------- Bell ringer duels ---------- */
+.duel{
+  background:rgba(8,21,43,.7);border:1px solid var(--navy-700);border-radius:5px;
+  padding:20px;margin-bottom:14px;
+}
+.duel-q{font-family:var(--serif);font-size:1.15rem;font-style:italic;color:var(--cream);margin-bottom:16px}
+.picks{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch}
+.pick{
+  background:var(--navy-800);border:1px solid var(--navy-600);color:var(--cream);
+  font-family:var(--sans);font-size:1rem;font-weight:400;padding:16px 12px;border-radius:4px;
+  cursor:pointer;transition:.18s;text-align:center;line-height:1.3;
+}
+.pick small{display:block;font-family:var(--mono);font-size:.62rem;color:var(--slate-dim);letter-spacing:.1em;margin-top:5px;text-transform:uppercase}
+.pick:hover{border-color:var(--gold);transform:translateY(-2px)}
+.pick.on{background:rgba(200,164,77,.14);border-color:var(--gold);color:var(--gold-bright)}
+.pick.on small{color:var(--gold)}
+.vs{font-family:var(--serif);font-style:italic;color:var(--slate-dim);align-self:center;font-size:1.1rem}
+textarea,input[type=text]{
+  width:100%;background:var(--navy-950);border:1px solid var(--navy-600);border-radius:4px;
+  color:var(--cream);font-family:var(--sans);font-size:.95rem;font-weight:300;padding:12px 14px;
+  margin-top:12px;resize:vertical;line-height:1.55;
+}
+textarea:focus,input[type=text]:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 2px rgba(200,164,77,.15)}
+textarea::placeholder,input::placeholder{color:var(--slate-dim);font-style:italic}
+
+/* ---------- Buttons ---------- */
+button{font-family:var(--sans)}
+.btn{
+  background:var(--gold);color:var(--navy-950);border:none;padding:12px 22px;border-radius:3px;
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;
+  cursor:pointer;transition:.18s;
+}
+.btn:hover{background:var(--gold-bright)}
+.btn.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.btn.ghost:hover{background:rgba(200,164,77,.12)}
+.btn:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+
+.reveal{
+  display:none;margin-top:18px;padding:18px 20px;border-left:2px solid var(--gold);
+  background:rgba(200,164,77,.07);border-radius:0 4px 4px 0;
+}
+.reveal.show{display:block;animation:fade .4s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.reveal p+p{margin-top:10px}
+
+/* ---------- Video link ---------- */
+.video-link{
+  display:flex;align-items:center;gap:20px;flex-wrap:wrap;text-decoration:none;color:inherit;
+  border:1px solid var(--gold-dim);border-radius:5px;padding:22px 24px;margin-bottom:26px;
+  background:linear-gradient(150deg,rgba(23,50,83,.7),rgba(8,21,43,.8));transition:.2s;
+}
+.video-link:hover,.video-link:focus-visible{border-color:var(--gold);background:rgba(200,164,77,.09);outline:none}
+.vl-mark{
+  flex-shrink:0;width:52px;height:52px;border-radius:50%;border:1px solid var(--gold);
+  color:var(--gold);display:grid;place-items:center;font-size:1.15rem;padding-left:4px;
+}
+.video-link:hover .vl-mark{background:var(--gold);color:var(--navy-950)}
+.vl-body{flex:1;min-width:220px;display:block}
+.vl-tag{font-family:var(--mono);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:block}
+.vl-title{font-family:var(--serif);font-size:1.3rem;font-weight:700;line-height:1.2;display:block;margin:7px 0 5px}
+.vl-sub{font-size:.85rem;color:var(--slate);display:block}
+.vl-url{font-family:var(--mono);font-size:.72rem;color:var(--slate-dim);letter-spacing:.06em;word-break:break-all}
+
+/* ---------- Quiz ---------- */
+.q{border-top:1px solid var(--navy-700);padding:22px 0}
+.q:first-of-type{border-top:none;padding-top:0}
+.qnum{font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;color:var(--gold);display:block;margin-bottom:7px}
+.qtext{font-size:1.02rem;color:var(--cream);font-weight:400;margin-bottom:14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{
+  text-align:left;background:var(--navy-800);border:1px solid var(--navy-600);color:var(--cream);
+  padding:13px 16px;border-radius:4px;cursor:pointer;font-size:.94rem;font-weight:300;transition:.15s;
+  display:flex;gap:12px;align-items:flex-start;line-height:1.45;
+}
+.opt .ltr{font-family:var(--mono);font-size:.78rem;color:var(--gold);font-weight:600;flex-shrink:0}
+.opt:hover:not(:disabled){border-color:var(--gold);background:var(--navy-700)}
+.opt.right{border-color:var(--green);background:rgba(95,176,138,.14)}
+.opt.right .ltr{color:var(--green)}
+.opt.wrong{border-color:var(--rose);background:rgba(210,114,106,.13)}
+.opt.wrong .ltr{color:var(--rose)}
+.opt:disabled{cursor:default;opacity:.85}
+.fb{display:none;margin-top:11px;font-size:.9rem;color:var(--slate);padding-left:2px;border-left:2px solid var(--gold);padding:8px 0 8px 13px}
+.fb.show{display:block}
+.score-strip{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  background:rgba(200,164,77,.08);border:1px solid var(--gold-dim);border-radius:4px;padding:15px 20px;margin-top:22px;
+}
+.score-strip .big{font-family:var(--serif);font-size:1.9rem;color:var(--gold-bright);font-weight:700}
+.score-strip .cap{font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--slate-dim)}
+
+/* ---------- Arena ---------- */
+.arena-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-bottom:20px}
+.type-card{
+  background:var(--navy-800);border:1px solid var(--navy-600);border-radius:5px;padding:20px;
+  cursor:pointer;transition:.2s;text-align:left;color:var(--cream);
+}
+.type-card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.type-card.on{border-color:var(--gold);background:rgba(200,164,77,.13);box-shadow:0 0 0 1px var(--gold)}
+.type-card h4{font-family:var(--serif);font-size:1.25rem;font-weight:700;margin-bottom:6px;color:var(--gold-bright)}
+.type-card p{font-size:.86rem;color:var(--slate);font-weight:300;line-height:1.5}
+.type-card .ex{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;color:var(--slate-dim);margin-top:10px;text-transform:uppercase}
+
+.draw-stage{
+  border:1px dashed var(--gold-dim);border-radius:5px;padding:34px 26px;text-align:center;
+  background:rgba(8,21,43,.6);margin-bottom:20px;
+}
+.draw-stage.dealt{border-style:solid;text-align:left;background:linear-gradient(150deg,rgba(23,50,83,.9),rgba(8,21,43,.9))}
+#cardBody{display:none}
+.card-tag{font-family:var(--mono);font-size:.64rem;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.card-name{font-family:var(--serif);font-size:1.7rem;font-weight:700;margin:8px 0 10px;line-height:1.15}
+.card-desc{color:var(--slate);font-size:.96rem;margin-bottom:16px}
+.twist{
+  border-left:2px solid var(--rose);padding:11px 0 11px 15px;background:rgba(210,114,106,.08);
+  border-radius:0 4px 4px 0;font-size:.92rem;
+}
+.twist b{font-family:var(--mono);font-size:.64rem;letter-spacing:.18em;color:var(--rose);text-transform:uppercase;display:block;margin-bottom:5px}
+
+.canvas-block{margin-bottom:16px}
+.canvas-block .blk{
+  font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;
+}
+.canvas-block .hint{color:var(--slate-dim);text-transform:none;letter-spacing:.04em;font-size:.72rem;font-style:italic}
+
+/* VRIO test */
+.vrio{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.vrio-item{background:var(--navy-800);border:1px solid var(--navy-600);border-radius:4px;padding:15px}
+.vrio-item h5{font-family:var(--serif);font-size:1.02rem;font-weight:700;color:var(--cream);margin-bottom:4px}
+.vrio-item p{font-size:.8rem;color:var(--slate-dim);margin-bottom:11px;line-height:1.45}
+.yn{display:flex;gap:7px}
+.yn button{
+  flex:1;background:var(--navy-950);border:1px solid var(--navy-600);color:var(--slate);
+  font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;padding:7px;border-radius:3px;cursor:pointer;transition:.15s;
+}
+.yn button:hover{border-color:var(--gold)}
+.yn button.y.on{background:rgba(95,176,138,.2);border-color:var(--green);color:var(--green)}
+.yn button.n.on{background:rgba(210,114,106,.2);border-color:var(--rose);color:var(--rose)}
+#vrioVerdict{margin-top:16px;font-family:var(--serif);font-size:1.1rem;font-style:italic;color:var(--gold-bright);min-height:1.6em}
+
+/* Timer */
+.timer-wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#clock{font-family:var(--mono);font-size:2.6rem;font-weight:500;color:var(--gold-bright);letter-spacing:.04em;line-height:1}
+#clock.low{color:var(--rose);animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.45}}
+
+/* Exit ticket */
+.exit-q{margin-bottom:20px}
+.exit-q .p{font-size:1rem;color:var(--cream);margin-bottom:2px}
+.exit-q .verb{font-family:var(--mono);font-size:.64rem;letter-spacing:.18em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:6px}
+#summaryOut{
+  display:none;white-space:pre-wrap;font-family:var(--mono);font-size:.8rem;line-height:1.75;
+  background:var(--navy-950);border:1px solid var(--gold-dim);border-radius:4px;padding:22px;
+  margin-top:18px;color:var(--cream);max-height:460px;overflow:auto;
+}
+#summaryOut.show{display:block}
+
+/* ---------- Certificate ---------- */
+.certificate{
+  display:none;margin-top:22px;padding:6px;border-radius:6px;
+  background:linear-gradient(150deg,var(--gold),rgba(200,164,77,.25) 40%,var(--gold-bright));
+}
+.certificate.show{display:block;animation:fade .5s ease}
+.cert-inner{
+  background:radial-gradient(ellipse 700px 380px at 50% 0%,#173253,#08152B 70%);
+  border:1px solid var(--gold-dim);border-radius:3px;padding:44px 34px 34px;text-align:center;
+}
+.cert-eyebrow{font-family:var(--mono);font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.cert-lede{font-family:var(--sans);font-size:.86rem;color:var(--slate);font-style:italic;margin:22px 0 6px}
+.cert-name{
+  font-family:var(--serif);font-weight:700;font-size:clamp(1.9rem,6vw,3.2rem);line-height:1.1;
+  color:var(--gold-bright);letter-spacing:-.01em;padding-bottom:12px;
+  border-bottom:1px solid var(--gold-dim);display:inline-block;max-width:100%;
+}
+.cert-title{font-family:var(--serif);font-size:1.55rem;font-weight:700;color:var(--cream);line-height:1.2}
+.cert-title span{
+  display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--slate);font-weight:400;margin-top:7px;
+}
+.cert-track{
+  font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);
+  border:1px solid var(--gold-dim);border-radius:99px;padding:8px 20px;display:inline-block;margin:22px 0 4px;
+}
+.cert-stats{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin:26px 0 30px}
+.cert-stats div{min-width:88px}
+.cert-stats b{font-family:var(--serif);font-size:1.6rem;color:var(--cream);font-weight:700;display:block}
+.cert-stats span{font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--slate-dim)}
+.cert-foot{
+  display:flex;justify-content:space-between;align-items:flex-end;gap:22px;flex-wrap:wrap;
+  border-top:1px solid var(--navy-700);padding-top:24px;text-align:left;
+}
+.seal{
+  width:74px;height:74px;border-radius:50%;border:2px solid var(--gold);
+  display:grid;place-items:center;align-content:center;color:var(--gold);flex-shrink:0;
+  box-shadow:inset 0 0 0 4px rgba(200,164,77,.15);
+}
+.seal span{font-size:1.2rem;line-height:1}
+.seal small{font-family:var(--mono);font-size:.5rem;letter-spacing:.14em;margin-top:3px}
+.cert-sign{text-align:right;flex:1;min-width:170px}
+.cert-sign .line{display:block;height:1px;background:var(--gold-dim);margin-bottom:7px}
+.cert-sign .who{font-family:var(--mono);font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--slate)}
+.cert-sign .when{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--slate-dim);margin-top:4px}
+#certList li{color:var(--slate)}
+#certList li.ok{color:var(--green)}
+#certList li.no{color:var(--rose)}
+
+footer{
+  border-top:1px solid var(--gold-dim);padding-top:22px;margin-top:60px;
+  font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;color:var(--slate-dim);
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+
+@media(max-width:640px){
+  .picks{grid-template-columns:1fr}
+  .vs{padding:2px 0}
+  header{padding:38px 0 24px}
+  .card{padding:20px}
+  .timebox{margin-left:0;width:100%}
+}
+@media print{
+  body{background:#fff;color:#000}
+  .rail,.btn,.btnrow{display:none!important}
+  .video-link{border:1px solid #999;background:#fff;color:#000}
+  .vl-title,.vl-tag,.vl-url{color:#000}
+  .card,.duel{border:1px solid #999;background:#fff}
+  h1,h2,.card-name{color:#000}
+  .reveal{display:block!important}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow"><span>AP Business with Personal Finance</span><span>Unit: Strategy</span></div>
+  <h1>The <em>Edge</em></h1>
+  <p class="subtitle">Every business you love beat somebody. Today you find out how — and then you go take the edge for your own Business Canvas venture.</p>
+  <div class="meta-row">
+    <span>Video <b>7 min</b></span>
+    <span>Total <b>50–55 min</b></span>
+    <span>Format <b>Pairs → Arena teams</b></span>
+    <span>Deliverable <b>Canvas advantage claim</b></span>
+  </div>
+</header>
+</div>
+
+<nav class="rail" aria-label="Activity stations">
+  <div class="wrap">
+    <div class="rail-inner">
+      <a href="#bell"><span class="n">01 / Bell Ringer</span><span class="t">You Already Chose</span></a>
+      <a href="#watch"><span class="n">02 / Video</span><span class="t">Three Kinds of Edge</span></a>
+      <a href="#arena"><span class="n">03 / Application</span><span class="t">The Advantage Arena</span></a>
+      <a href="#exit"><span class="n">04 / Exit Ticket</span><span class="t">Claim &amp; Defend</span></a>
+      <a href="#cert"><span class="n">05 / Certificate</span><span class="t">Get Your Badge</span></a>
+    </div>
+  </div>
+  <div class="bar"><i id="progressBar"></i></div>
+</nav>
+
+<div class="wrap">
+
+<!-- ================= 01 BELL RINGER ================= -->
+<section id="bell">
+  <div class="sec-head">
+    <span class="sec-num">01</span>
+    <h2>You Already Chose</h2>
+    <span class="timebox">5 minutes · independent</span>
+  </div>
+  <p class="lead">You make competitive-advantage decisions every week without calling them that. Pick a side in each matchup below and write <strong>the one reason</strong> — not three reasons, one. Then we'll name what you just did.</p>
+
+  <div class="duel">
+    <p class="duel-q">You need a phone charger tonight. Where do you buy it?</p>
+    <div class="picks">
+      <button class="pick" data-duel="1">Walmart<small>Whatever's cheapest</small></button>
+      <span class="vs">vs.</span>
+      <button class="pick" data-duel="1">Apple Store<small>The official one</small></button>
+    </div>
+    <textarea rows="2" id="bell1" placeholder="The one reason I picked that…"></textarea>
+  </div>
+
+  <div class="duel">
+    <p class="duel-q">You're selling a used bike. Which app do you post it on?</p>
+    <div class="picks">
+      <button class="pick" data-duel="2">Facebook Marketplace<small>Everyone's already there</small></button>
+      <span class="vs">vs.</span>
+      <button class="pick" data-duel="2">A brand-new resale app<small>Zero seller fees</small></button>
+    </div>
+    <textarea rows="2" id="bell2" placeholder="The one reason I picked that…"></textarea>
+  </div>
+
+  <div class="duel">
+    <p class="duel-q">Two taco spots, same street, same prices. One has a 40-minute wait. Why?</p>
+    <div class="picks">
+      <button class="pick" data-duel="3">Better food, hands down</button>
+      <span class="vs">or</span>
+      <button class="pick" data-duel="3">Something else entirely</button>
+    </div>
+    <textarea rows="2" id="bell3" placeholder="Name the 'something' — be specific…"></textarea>
+  </div>
+
+  <div class="btnrow">
+    <button class="btn" onclick="show('bellReveal')">Name what I just did</button>
+  </div>
+
+  <div class="reveal" id="bellReveal">
+    <span class="label">Debrief</span>
+    <p>Every reason you wrote is a <strong>competitive advantage</strong> — the thing that made one business win a customer that the other one lost.</p>
+    <p>Matchup 1 usually splits between <em>price</em> and <em>trust/quality</em>. Matchup 2 is almost always <em>"more people are already on it"</em> — that's a different beast entirely. Matchup 3 is the interesting one: when price and product are identical, the winner is running on something invisible — service, reputation, location, atmosphere, or the fact that your cousin works there.</p>
+    <p><b>Watch for this in the video:</b> the professor sorts every one of your answers into exactly three buckets. Hold onto your reasons and see which bucket each one lands in.</p>
+  </div>
+</section>
+
+<!-- ================= 02 VIDEO ================= -->
+<section id="watch">
+  <div class="sec-head">
+    <span class="sec-num">02</span>
+    <h2>Three Kinds of Edge</h2>
+    <span class="timebox">18 minutes · watch + note-catcher</span>
+  </div>
+  <p class="lead">Open the video in a second tab so you can keep this page beside it. Watch once straight through, then replay while you answer — pausing is encouraged. The multiple-choice items check themselves; the written items reveal a model response after you've committed an answer.</p>
+
+  <a class="video-link" href="https://youtu.be/xXF8aS-sbJI" target="_blank" rel="noopener">
+    <span class="vl-mark" aria-hidden="true">▶</span>
+    <span class="vl-body">
+      <span class="vl-tag">Watch on YouTube · opens in a new tab</span>
+      <span class="vl-title">What is Competitive Advantage? (With Real-World Examples)</span>
+      <span class="vl-sub">From A Business Professor · approx. 7 minutes</span>
+    </span>
+    <span class="vl-url">youtu.be/xXF8aS-sbJI</span>
+  </a>
+
+  <div class="card">
+    <div id="quizHost"></div>
+    <div class="score-strip">
+      <div><span class="cap">Auto-checked items</span><div class="big"><span id="scoreNow">0</span> / 6</div></div>
+      <div style="font-size:.88rem;color:var(--slate);max-width:44ch">Missed one? Scrub back and find the moment. Wrong answers you can locate are worth more than right answers you guessed.</div>
+    </div>
+  </div>
+
+  <div class="card gold">
+    <span class="label">Written response · commit before revealing</span>
+    <div class="exit-q">
+      <span class="verb">Explain</span>
+      <p class="p">Cost advantage and differentiation advantage can both make a company profitable. Explain why a firm usually cannot chase both at full strength at the same time.</p>
+      <textarea rows="4" id="w1" placeholder="Your response…"></textarea>
+    </div>
+    <div class="exit-q">
+      <span class="verb">Describe</span>
+      <p class="p">The video uses Nike as its closing case. Describe <b>two</b> different advantages Nike is running on, and identify which type each one is.</p>
+      <textarea rows="4" id="w2" placeholder="Your response…"></textarea>
+    </div>
+    <div class="btnrow">
+      <button class="btn ghost" onclick="show('modelAns')">Reveal model responses</button>
+    </div>
+    <div class="reveal" id="modelAns">
+      <span class="label">Model response · #1</span>
+      <p>The two strategies pull resources in opposite directions. Cost advantage comes from stripping out expense — standardizing the product, running lean processes, buying at scale — while differentiation requires <em>spending</em> on the things that make a product feel special: better materials, design, R&amp;D, service, marketing. Money poured into being distinctive raises unit costs, and money squeezed out to hit the lowest price erodes the very features customers were paying a premium for. A firm that tries both at once often ends up neither cheapest nor most desirable — it gets beaten from both sides.</p>
+      <span class="label" style="margin-top:16px">Model response · #2</span>
+      <p>Nike runs on <b>differentiation</b> through product design and athletic technology — cushioning systems and performance features competitors can't simply copy — and on <b>differentiation through branding</b>, where decades of marketing and athlete endorsement mean the swoosh itself carries value no rival logo has. A strong answer could also name Nike's <b>outsourced manufacturing</b> as a cost lever, or its athlete-and-fan community as an emerging network effect. What matters is naming the advantage <em>and</em> the type.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 ARENA ================= -->
+<section id="arena">
+  <div class="sec-head">
+    <span class="sec-num">03</span>
+    <h2>The Advantage Arena</h2>
+    <span class="timebox">25 minutes · teams of 3–4</span>
+  </div>
+  <p class="lead">Here's the game. Your team draws a venture. You <strong>claim exactly one</strong> type of advantage — no hedging, no "we'll do all three." You build the claim into four blocks of your Business Model Canvas. Then you survive 60 seconds of cross-examination from a rival team. <strong>The claim that survives wins the round.</strong></p>
+
+  <!-- ROUND 1 -->
+  <div class="card">
+    <span class="label">Round 1 · Draw your venture</span>
+    <div class="draw-stage" id="stage">
+      <p id="stagePrompt" style="color:var(--slate)">Nobody picks their market. Deal the card.</p>
+      <div id="cardBody">
+        <span class="card-tag" id="cTag"></span>
+        <div class="card-name" id="cName"></div>
+        <p class="card-desc" id="cDesc"></p>
+        <div class="twist"><b>The complication</b><span id="cTwist"></span></div>
+      </div>
+    </div>
+    <div class="btnrow">
+      <button class="btn" id="dealBtn" onclick="deal()">Deal the venture card</button>
+      <button class="btn ghost" onclick="deal()">Redraw</button>
+    </div>
+  </div>
+
+  <!-- ROUND 2 -->
+  <div class="card">
+    <span class="label">Round 2 · Claim one edge — and only one</span>
+    <div class="arena-grid">
+      <button class="type-card" data-type="Cost advantage">
+        <h4>Cost</h4>
+        <p>You deliver the same value for less, because your operation is genuinely cheaper to run — scale, sourcing, or process.</p>
+        <span class="ex">Walmart · Southwest</span>
+      </button>
+      <button class="type-card" data-type="Differentiation advantage">
+        <h4>Differentiation</h4>
+        <p>You charge more and customers pay it, because what you offer is better, rarer, or means something to them.</p>
+        <span class="ex">Apple · Nike</span>
+      </button>
+      <button class="type-card" data-type="Network advantage">
+        <h4>Network</h4>
+        <p>Your product gets more valuable every time somebody else joins — so leaving costs your customer more than staying.</p>
+        <span class="ex">Alibaba · Marketplace apps</span>
+      </button>
+    </div>
+    <p style="font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;color:var(--gold);min-height:1.4em" id="claimEcho"></p>
+  </div>
+
+  <!-- ROUND 3 -->
+  <div class="card">
+    <span class="label">Round 3 · Wire it into your canvas</span>
+    <p style="color:var(--slate);font-size:.94rem;margin-bottom:20px">An advantage that lives only in your pitch isn't real. Show it operating in four blocks of the canvas. If a block contradicts your claim, your claim is wrong — fix the claim, not the block.</p>
+
+    <div class="canvas-block">
+      <span class="blk">Value Proposition <span class="hint">What the customer gets that they can't get next door</span></span>
+      <textarea rows="2" id="cv1" placeholder="Customers choose us because…"></textarea>
+    </div>
+    <div class="canvas-block">
+      <span class="blk">Key Resources <span class="hint">What you own or control that makes the edge possible</span></span>
+      <textarea rows="2" id="cv2" placeholder="We have access to…"></textarea>
+    </div>
+    <div class="canvas-block">
+      <span class="blk">Key Activities <span class="hint">What you do differently every single day to protect it</span></span>
+      <textarea rows="2" id="cv3" placeholder="Every day we…"></textarea>
+    </div>
+    <div class="canvas-block">
+      <span class="blk">Cost Structure &amp; Revenue Streams <span class="hint">Where the money proves the claim — low margin/high volume, or premium price?</span></span>
+      <textarea rows="2" id="cv4" placeholder="Our pricing and spending show this edge because…"></textarea>
+    </div>
+  </div>
+
+  <!-- ROUND 4: sustainability -->
+  <div class="card gold">
+    <span class="label">Round 4 · The durability test</span>
+    <p style="color:var(--slate);font-size:.94rem;margin-bottom:18px">An advantage that disappears in one season isn't an advantage — it's a head start. Answer honestly. Four yeses is a moat; two or fewer is a warning.</p>
+    <div class="vrio" id="vrioHost">
+      <div class="vrio-item" data-v="0">
+        <h5>Valuable?</h5>
+        <p>Do customers actually pay for this, or do we just think it's cool?</p>
+        <div class="yn"><button class="y">Yes</button><button class="n">No</button></div>
+      </div>
+      <div class="vrio-item" data-v="1">
+        <h5>Rare?</h5>
+        <p>Is anyone else in our market already doing this well?</p>
+        <div class="yn"><button class="y">Yes</button><button class="n">No</button></div>
+      </div>
+      <div class="vrio-item" data-v="2">
+        <h5>Hard to copy?</h5>
+        <p>Could a funded competitor match it within 90 days?</p>
+        <div class="yn"><button class="y">Yes</button><button class="n">No</button></div>
+      </div>
+      <div class="vrio-item" data-v="3">
+        <h5>Built to hold?</h5>
+        <p>Are our people, systems, and money actually organized around it?</p>
+        <div class="yn"><button class="y">Yes</button><button class="n">No</button></div>
+      </div>
+    </div>
+    <p id="vrioVerdict"></p>
+  </div>
+
+  <!-- ROUND 5: defense -->
+  <div class="card">
+    <span class="label">Round 5 · Survive the cross-examination</span>
+    <p style="color:var(--slate);font-size:.94rem;margin-bottom:18px">Rival team gets one challenge question. You get 60 seconds, standing, no notes. Start the clock and pull a challenge.</p>
+    <div class="timer-wrap">
+      <div id="clock">1:00</div>
+      <div class="btnrow" style="margin-top:0">
+        <button class="btn" id="timerBtn" onclick="toggleTimer()">Start defense</button>
+        <button class="btn ghost" onclick="resetTimer()">Reset</button>
+        <button class="btn ghost" onclick="pullChallenge()">Pull challenge card</button>
+      </div>
+    </div>
+    <div class="reveal show" id="challengeBox" style="display:none">
+      <span class="label">Challenge from the floor</span>
+      <p id="challengeText" style="font-family:var(--serif);font-size:1.15rem;font-style:italic"></p>
+    </div>
+
+    <div style="margin-top:26px;border-top:1px solid var(--navy-700);padding-top:20px">
+      <span class="label">Judges' scorecard · 12 points</span>
+      <div id="rubricHost"></div>
+      <div class="score-strip">
+        <div><span class="cap">Round total</span><div class="big"><span id="rubricScore">0</span> / 12</div></div>
+        <div style="font-size:.88rem;color:var(--slate);max-width:42ch" id="rubricNote">Award points as each team defends.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 EXIT TICKET ================= -->
+<section id="exit">
+  <div class="sec-head">
+    <span class="sec-num">04</span>
+    <h2>Claim &amp; Defend</h2>
+    <span class="timebox">7 minutes · independent · turn in</span>
+  </div>
+  <p class="lead">Arena's over. Now answer for <strong>your own Business Canvas venture</strong> — the one you're actually building this project, not the card you drew.</p>
+
+  <div class="card">
+    <div class="exit-q">
+      <span class="verb">Identify</span>
+      <p class="p">Which of the three advantages is your Business Canvas venture really running on? Name it in one sentence — no hedging.</p>
+      <textarea rows="2" id="x1" placeholder="My venture competes on…"></textarea>
+    </div>
+    <div class="exit-q">
+      <span class="verb">Explain</span>
+      <p class="p">Explain how one specific block of your canvas (Key Resources, Key Activities, Channels, or Cost Structure) proves that claim is real rather than aspirational.</p>
+      <textarea rows="3" id="x2" placeholder="Block: ________ . It proves the claim because…"></textarea>
+    </div>
+    <div class="exit-q">
+      <span class="verb">Evaluate</span>
+      <p class="p">A competitor with twice your funding opens next door tomorrow and copies your best idea. Which part of your advantage survives, and which part doesn't?</p>
+      <textarea rows="3" id="x3" placeholder="Survives: … Doesn't: …"></textarea>
+    </div>
+    <div class="exit-q">
+      <span class="verb">Revise</span>
+      <p class="p">One change you're making to your canvas tomorrow because of today.</p>
+      <input type="text" id="x4" placeholder="Tomorrow I'm changing…">
+    </div>
+    <div class="btnrow">
+      <button class="btn" onclick="buildSummary()">Build my response sheet</button>
+      <button class="btn ghost" onclick="copySummary()">Copy to clipboard</button>
+      <button class="btn ghost" onclick="saveImage()">Save as image</button>
+    </div>
+    <div id="summaryOut"></div>
+  </div>
+</section>
+
+<!-- ================= 05 CERTIFICATE ================= -->
+<section id="cert">
+  <div class="sec-head">
+    <span class="sec-num">05</span>
+    <h2>Get Your Badge</h2>
+    <span class="timebox">2 minutes · earned, not given</span>
+  </div>
+  <p class="lead">Finish the work and the badge issues itself. Your certificate is stamped with the advantage track you claimed in the Arena and the three scores you actually earned — so it's worth exactly what you put into it.</p>
+
+  <div class="card gold">
+    <div style="display:grid;grid-template-columns:2fr 1fr;gap:14px">
+      <div>
+        <span class="label">Your name, spelled the way you want it printed</span>
+        <input type="text" id="certName" placeholder="First and last name" maxlength="42" style="margin-top:0">
+      </div>
+      <div>
+        <span class="label">Period</span>
+        <input type="text" id="certPeriod" placeholder="e.g. 3" maxlength="12" style="margin-top:0">
+      </div>
+    </div>
+    <div class="btnrow">
+      <button class="btn" onclick="issueCert()">Issue my certificate</button>
+      <button class="btn ghost" id="certSaveBtn" onclick="saveCert()" disabled style="opacity:.4">Save badge as image</button>
+    </div>
+    <div class="reveal" id="certBlock">
+      <span class="label">Requirements</span>
+      <ul id="certList" style="list-style:none;font-size:.94rem;line-height:2"></ul>
+    </div>
+  </div>
+
+  <!-- on-screen certificate -->
+  <div id="certCard" class="certificate">
+    <div class="cert-inner">
+      <p class="cert-eyebrow">AP Business with Personal Finance · Certificate of Completion</p>
+      <p class="cert-lede">This certifies that</p>
+      <p class="cert-name" id="certOutName">—</p>
+      <p class="cert-lede">has completed the strategy activity</p>
+      <p class="cert-title">The Edge<span>Competitive Advantage</span></p>
+      <p class="cert-track" id="certTrack">—</p>
+      <div class="cert-stats" id="certStats"></div>
+      <div class="cert-foot">
+        <div class="seal" aria-hidden="true"><span>★</span><small>AP · BPF</small></div>
+        <div class="cert-sign">
+          <span class="line"></span>
+          <span class="who">Instructor</span>
+          <span class="when" id="certDate"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>The Edge · Competitive Advantage · AP Business with Personal Finance</span>
+  <span>Video: From A Business Professor</span>
+</footer>
+</div>
+
+<script>
+/* ---------- helpers ---------- */
+const $=id=>document.getElementById(id);
+function show(id){$(id).classList.add('show');bump();}
+function val(id){return ($(id)&&$(id).value.trim())||'(no response)';}
+
+/* ---------- bell ringer picks ---------- */
+document.querySelectorAll('.pick').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.pick[data-duel="'+b.dataset.duel+'"]').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');bump();
+  });
+});
+function pickText(n){
+  const el=document.querySelector('.pick[data-duel="'+n+'"].on');
+  return el?el.childNodes[0].textContent.trim():'(no pick)';
+}
+
+/* ---------- video quiz ---------- */
+const QUIZ=[
+ {q:"According to the video, competitive advantage is best defined as a company's ability to —",
+  o:["Produce goods at the absolute lowest possible cost","Outperform its rivals in the marketplace","Grow revenue faster than inflation","Avoid competition by entering a brand-new market"],
+  a:1,
+  f:"It's a relative idea, not an absolute one. You can only have an advantage compared to somebody. A firm can be efficient and still have no advantage if every rival is equally efficient."},
+
+ {q:"Which set correctly lists the three types of advantage the video identifies?",
+  o:["Price, product, and place","Cost, differentiation, and network","Scale, speed, and service","Internal, external, and hybrid"],
+  a:1,
+  f:"Cost, differentiation, and network. The first two come from Porter's classic framework; network advantage is the modern addition that explains platform businesses."},
+
+ {q:"Walmart and Southwest Airlines are used as examples of —",
+  o:["Differentiation advantage","Network advantage","Cost advantage","Having no sustainable advantage"],
+  a:2,
+  f:"Both win by running cheaper than rivals and passing part of that savings to customers as lower prices. Southwest does it with a single aircraft type and fast turnarounds; Walmart does it with scale and supply chain leverage."},
+
+ {q:"The video attributes cost advantage to sources including —",
+  o:["Economies of scale, supply chain management, and efficient production","Patents, trademarks, and copyrights","Celebrity endorsement and heavy advertising","First-mover timing alone"],
+  a:0,
+  f:"Cost advantage is operational. It's built in the warehouse, the factory, and the contract — not in the marketing department."},
+
+ {q:"A social marketplace app becomes more useful to every buyer each time a new seller signs up. This is —",
+  o:["Cost advantage, because more sellers lower prices","Differentiation advantage, because the app feels premium","Network advantage, because value rises with the number of users","Not an advantage, because the app doesn't make the product"],
+  a:2,
+  f:"This is why Alibaba is the video's example. Buyers go where sellers are and sellers go where buyers are, so the leader's lead compounds — and a rival with a better-designed app can still lose badly."},
+
+ {q:"The video lists benefits of holding a competitive advantage. Which is NOT one of them?",
+  o:["Higher profitability","Sustainable growth","A stronger position in the market","Freedom from ever having to innovate again"],
+  a:3,
+  f:"The opposite is true. Advantages erode — rivals copy, technology shifts, tastes move. Holding an edge requires continuous innovation, which is exactly why the video treats innovation as a way of building advantage in the first place."}
+];
+let answered=0,correct=0;
+const host=$('quizHost');
+QUIZ.forEach((item,i)=>{
+  const d=document.createElement('div');d.className='q';
+  d.innerHTML='<span class="qnum">Question '+(i+1).toString().padStart(2,'0')+'</span><p class="qtext">'+item.q+'</p>';
+  const box=document.createElement('div');box.className='opts';
+  item.o.forEach((txt,j)=>{
+    const b=document.createElement('button');b.className='opt';
+    b.innerHTML='<span class="ltr">'+'ABCD'[j]+'</span><span>'+txt+'</span>';
+    b.onclick=()=>{
+      box.querySelectorAll('.opt').forEach(x=>x.disabled=true);
+      if(j===item.a){b.classList.add('right');correct++;}
+      else{b.classList.add('wrong');box.querySelectorAll('.opt')[item.a].classList.add('right');}
+      answered++;$('scoreNow').textContent=correct;
+      d.querySelector('.fb').classList.add('show');bump();
+    };
+    box.appendChild(b);
+  });
+  d.appendChild(box);
+  const fb=document.createElement('div');fb.className='fb';fb.textContent=item.f;d.appendChild(fb);
+  host.appendChild(d);
+});
+
+/* ---------- arena: venture cards ---------- */
+const CARDS=[
+ {tag:"Food service",name:"The Midnight Waffle Trailer",desc:"A food trailer parked outside the stadium and the late shift at the hospital, selling one thing extremely well from 9pm to 3am.",twist:"A national breakfast chain just opened a 24-hour location four blocks away with a $2 value menu."},
+ {tag:"Resale",name:"Sole Custody",desc:"Sneaker cleaning, restoration, and custom painting, run out of a garage with a two-day turnaround.",twist:"Your two best customers just discovered a mail-in service that charges 30% less."},
+ {tag:"Local services",name:"Driveway Detail Co.",desc:"Mobile car detailing that comes to the customer's house or office — no drop-off, no waiting room.",twist:"Three classmates watched the same TikTok you did and launched identical businesses this month."},
+ {tag:"Marketplace",name:"LockerList",desc:"An app where students at one high school buy, sell, and trade textbooks, calculators, uniforms, and instruments.",twist:"It only works if roughly 200 students join — and right now you have 11."},
+ {tag:"Agribusiness",name:"Sunday Harvest Boxes",desc:"A weekly produce box sourced from four farms within 30 miles, delivered to porches every Sunday morning.",twist:"The grocery store two exits down just launched same-day delivery with free shipping over $35."},
+ {tag:"Events",name:"The Gown Vault",desc:"Prom and homecoming dress rental with in-person fittings and free alterations, in a town with no formalwear store.",twist:"A national online rental service ships anywhere in two days and carries ten times your inventory."},
+ {tag:"Entertainment",name:"Respawn Lounge",desc:"An after-school esports lounge with tournament nights, high-end rigs, and a snack counter.",twist:"Every one of your customers already owns a console and free internet at home."},
+ {tag:"Education",name:"The Calc Clinic",desc:"Peer tutoring for AP math and science, sold as a monthly membership instead of by the hour.",twist:"The school just announced free after-school tutoring in the media center."},
+ {tag:"Apparel",name:"Class Of Custom",desc:"Custom senior class merch — hoodies, hats, and blankets — designed with each graduating class and printed to order.",twist:"Your entire product line can be reproduced by any print-on-demand site in under an hour."},
+ {tag:"Pet services",name:"Curbside Clippers",desc:"A grooming van that handles anxious dogs at home, with one appointment per hour and no crates.",twist:"You can only serve six dogs a day no matter how much demand you generate."}
+];
+function deal(){
+  const c=CARDS[Math.floor(Math.random()*CARDS.length)];
+  $('cTag').textContent=c.tag;$('cName').textContent=c.name;
+  $('cDesc').textContent=c.desc;$('cTwist').textContent=c.twist;
+  $('stagePrompt').style.display='none';$('cardBody').style.display='block';
+  $('stage').classList.add('dealt');$('dealBtn').textContent='Deal a different venture';
+  window._card=c.name;bump();
+}
+
+/* ---------- arena: claim ---------- */
+let claim='';
+document.querySelectorAll('.type-card').forEach(b=>{
+  b.onclick=()=>{
+    document.querySelectorAll('.type-card').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');claim=b.dataset.type;
+    $('claimEcho').textContent='▸ Claimed: '+claim.toUpperCase()+' — now go prove it in the canvas.';bump();
+  };
+});
+
+/* ---------- arena: durability ---------- */
+const vr=[null,null,null,null];
+document.querySelectorAll('#vrioHost .vrio-item').forEach(item=>{
+  const i=+item.dataset.v;
+  item.querySelectorAll('.yn button').forEach(btn=>{
+    btn.onclick=()=>{
+      item.querySelectorAll('.yn button').forEach(x=>x.classList.remove('on'));
+      btn.classList.add('on');vr[i]=btn.classList.contains('y');verdict();bump();
+    };
+  });
+});
+function verdict(){
+  if(vr.includes(null)){$('vrioVerdict').textContent='';return;}
+  const y=vr.filter(Boolean).length;
+  const msg=[
+    "Zero yeses — this isn't an advantage yet. It's a business plan. Go back to Round 2 and claim something else.",
+    "One yes. Fragile. You'd lose this the week a real competitor showed up.",
+    "Two yeses. A head start, not a moat. Name what would have to change to make it stick.",
+    "Three yeses. Real advantage, but temporary — most likely it can be copied. Plan for the day it is.",
+    "Four yeses. That's a moat. Now the hard question: is your team being honest, or generous?"
+  ][y];
+  $('vrioVerdict').textContent=msg;
+}
+
+/* ---------- arena: timer ---------- */
+let t=60,tick=null;
+function paint(){
+  $('clock').textContent='0:'+String(t).padStart(2,'0');
+  $('clock').classList.toggle('low',t<=10);
+}
+function toggleTimer(){
+  if(tick){clearInterval(tick);tick=null;$('timerBtn').textContent='Resume';return;}
+  $('timerBtn').textContent='Pause';
+  tick=setInterval(()=>{
+    t--;paint();
+    if(t<=0){clearInterval(tick);tick=null;$('timerBtn').textContent='Time';$('clock').textContent="TIME";}
+  },1000);
+}
+function resetTimer(){clearInterval(tick);tick=null;t=60;paint();$('timerBtn').textContent='Start defense';}
+paint();
+
+const CHALLENGES=[
+ "Name the one thing a competitor would have to buy, hire, or build to erase your advantage. How much would it cost them?",
+ "You claimed cost — so show us the number. What's cheaper for you than for them, and by how much?",
+ "If your advantage is real, you should be able to raise your price 15% and keep most customers. Would you?",
+ "Which canvas block would collapse first if your advantage disappeared tomorrow?",
+ "Your complication card is aimed straight at your claim. Answer it directly — don't change the subject.",
+ "You said customers value this. What evidence do you have that isn't your own opinion?",
+ "Every business in this room could say what you just said. What can you say that they can't?",
+ "Your advantage depends on one person, one supplier, or one location. Which is it, and what happens when it's gone?"
+];
+function pullChallenge(){
+  $('challengeText').textContent=CHALLENGES[Math.floor(Math.random()*CHALLENGES.length)];
+  $('challengeBox').style.display='block';bump();
+}
+
+/* ---------- arena: rubric ---------- */
+const RUBRIC=[
+ "The claim is one type, stated clearly, with no hedging",
+ "All four canvas blocks actually support that one claim",
+ "The complication card was answered head-on",
+ "The team survived cross-examination without changing its claim"
+];
+let scores=[0,0,0,0];
+const rh=$('rubricHost');
+RUBRIC.forEach((txt,i)=>{
+  const row=document.createElement('div');
+  row.style.cssText='display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap;padding:11px 0;border-bottom:1px solid var(--navy-700)';
+  row.innerHTML='<span style="font-size:.92rem;color:var(--cream);flex:1;min-width:200px">'+txt+'</span>';
+  const g=document.createElement('div');g.className='yn';g.style.maxWidth='190px';
+  [0,1,2,3].forEach(n=>{
+    const b=document.createElement('button');b.textContent=n;
+    b.onclick=()=>{
+      g.querySelectorAll('button').forEach(x=>{x.classList.remove('on','y')});
+      b.classList.add('on','y');scores[i]=n;
+      const tot=scores.reduce((a,c)=>a+c,0);
+      $('rubricScore').textContent=tot;
+      $('rubricNote').textContent = tot>=10?"Airtight. This claim belongs in the canvas as written."
+        : tot>=7?"Solid claim with a soft spot. Name it before you submit the canvas."
+        : tot>=4?"The idea is there; the proof isn't. Rebuild Round 3."
+        : "Award points as each team defends.";
+      bump();
+    };
+    g.appendChild(b);
+  });
+  row.appendChild(g);rh.appendChild(row);
+});
+
+/* ---------- exit ticket export ---------- */
+function buildSummary(){
+  const line='─'.repeat(56);
+  const out=
+`THE EDGE — COMPETITIVE ADVANTAGE
+AP Business with Personal Finance
+${line}
+Name: ____________________  Period: ______  Date: __________
+
+01 · BELL RINGER
+Charger:      ${pickText(1)}
+   Reason ▸   ${val('bell1')}
+Bike listing: ${pickText(2)}
+   Reason ▸   ${val('bell2')}
+Taco line:    ${pickText(3)}
+   Reason ▸   ${val('bell3')}
+
+02 · VIDEO CHECK
+Auto-checked score: ${correct} / 6   (answered ${answered} of 6)
+
+Why a firm can't max cost and differentiation at once:
+${val('w1')}
+
+Two Nike advantages, by type:
+${val('w2')}
+
+03 · ADVANTAGE ARENA
+Venture drawn: ${window._card||'(none drawn)'}
+Advantage claimed: ${claim||'(none claimed)'}
+
+  Value Proposition ▸ ${val('cv1')}
+  Key Resources     ▸ ${val('cv2')}
+  Key Activities    ▸ ${val('cv3')}
+  Cost & Revenue    ▸ ${val('cv4')}
+
+  Durability test: ${vr.includes(null)?'(incomplete)':vr.filter(Boolean).length+' of 4 yeses'}
+  Judges' score:   ${scores.reduce((a,c)=>a+c,0)} / 12
+
+04 · EXIT TICKET — MY BUSINESS CANVAS VENTURE
+IDENTIFY ▸ ${val('x1')}
+
+EXPLAIN  ▸ ${val('x2')}
+
+EVALUATE ▸ ${val('x3')}
+
+REVISE   ▸ ${val('x4')}
+${line}`;
+  const o=$('summaryOut');o.textContent=out;o.classList.add('show');
+  o.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function copySummary(){
+  const o=$('summaryOut');
+  if(!o.classList.contains('show')){buildSummary();}
+  navigator.clipboard.writeText(o.textContent).then(
+    ()=>flash('Copied — paste it into your LMS submission.'),
+    ()=>flash('Copy blocked by the browser. Select the text and copy manually.')
+  );
+}
+/* ---------- save the response sheet as a PNG ---------- */
+async function saveImage(){
+  const o=$('summaryOut');
+  if(!o.classList.contains('show')) buildSummary();
+  if(document.fonts&&document.fonts.ready){try{await document.fonts.ready;}catch(e){}}
+
+  const WRAP=84, PAD=52, LH=26, SCALE=2;
+  const FONT='500 16px "IBM Plex Mono", ui-monospace, monospace';
+
+  // char-wrap the monospace text
+  const lines=[];
+  o.textContent.split('\n').forEach(raw=>{
+    if(raw.length<=WRAP){lines.push(raw);return;}
+    const indent=(raw.match(/^\s*/)||[''])[0]+'  ';
+    let rest=raw, first=true;
+    while(rest.length>WRAP){
+      let cut=rest.lastIndexOf(' ',WRAP);
+      if(cut<20)cut=WRAP;
+      lines.push((first?'':indent)+rest.slice(0,cut).trimEnd());
+      rest=rest.slice(cut).trimStart();first=false;
+    }
+    if(rest)lines.push(indent+rest);
+  });
+
+  const W=PAD*2+WRAP*9.62;
+  const H=PAD*2+lines.length*LH+30;
+  const c=document.createElement('canvas');
+  c.width=Math.round(W*SCALE);c.height=Math.round(H*SCALE);
+  const x=c.getContext('2d');x.scale(SCALE,SCALE);
+
+  // background + gold frame
+  x.fillStyle='#08152B';x.fillRect(0,0,W,H);
+  x.strokeStyle='#C8A44D';x.lineWidth=1;x.strokeRect(14.5,14.5,W-29,H-29);
+  x.fillStyle='#C8A44D';x.fillRect(0,0,W,5);
+
+  x.font=FONT;x.textBaseline='top';
+  let y=PAD;
+  lines.forEach(line=>{
+    const t=line.trim();
+    if(/^THE EDGE/.test(t)){
+      x.font='700 24px "Playfair Display", Georgia, serif';x.fillStyle='#E8C874';
+      x.fillText(t,PAD,y-2);x.font=FONT;y+=LH+6;return;
+    }
+    if(/^─+$/.test(t)){
+      x.strokeStyle='rgba(200,164,77,.35)';x.beginPath();
+      x.moveTo(PAD,y+LH/2);x.lineTo(W-PAD,y+LH/2);x.stroke();y+=LH;return;
+    }
+    if(/^\d\d · /.test(t)) x.fillStyle='#C8A44D';
+    else if(/▸/.test(t)) x.fillStyle='#F2EDE3';
+    else if(/^(AP Business|Name:)/.test(t)) x.fillStyle='#9DB0C7';
+    else x.fillStyle='#F2EDE3';
+    x.fillText(line,PAD,y);y+=LH;
+  });
+
+  const stamp=new Date().toISOString().slice(0,10);
+  c.toBlob(blob=>{
+    if(!blob){flash('Image export failed. Use Copy to clipboard instead.');return;}
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a');
+    a.href=url;a.download='the-edge-response-sheet-'+stamp+'.png';
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),4000);
+    flash('Image saved. On a phone, check Downloads or Photos.');
+  },'image/png');
+}
+
+/* ---------- certificate ---------- */
+const TRACKS={
+  'Cost advantage':'Cost Leadership Track',
+  'Differentiation advantage':'Differentiation Track',
+  'Network advantage':'Network Effects Track'
+};
+let certData=null;
+
+function issueCert(){
+  const name=$('certName').value.trim();
+  const exitDone=['x1','x2','x3','x4'].filter(id=>$(id).value.trim()).length;
+  const checks=[
+    [!!name,'Enter your name above'],
+    [answered>=5,'Answer at least 5 of the 6 video questions — you have '+answered],
+    [!!window._card,'Deal a venture card in the Arena'],
+    [!!claim,'Claim one advantage type in Round 2'],
+    [['cv1','cv2','cv3','cv4'].every(id=>$(id).value.trim()),'Fill all four canvas blocks in Round 3'],
+    [!vr.includes(null),'Answer all four durability questions in Round 4'],
+    [exitDone===4,'Finish the exit ticket — '+exitDone+' of 4 answered']
+  ];
+  const list=$('certList');list.innerHTML='';
+  checks.forEach(([pass,txt])=>{
+    const li=document.createElement('li');
+    li.className=pass?'ok':'no';
+    li.textContent=(pass?'✓  ':'✗  ')+txt;
+    list.appendChild(li);
+  });
+  $('certBlock').classList.add('show');
+
+  const missing=checks.filter(c=>!c[0]);
+  if(missing.length){
+    flash(missing.length+' requirement'+(missing.length>1?'s':'')+' left — see the checklist.');
+    $('certCard').classList.remove('show');
+    $('certSaveBtn').disabled=true;$('certSaveBtn').style.opacity='.4';
+    return;
+  }
+
+  const period=$('certPeriod').value.trim();
+  const date=new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+  certData={
+    name,period,date,
+    track:TRACKS[claim]||'Strategy Track',
+    quiz:correct+' / 6',
+    moat:vr.filter(Boolean).length+' / 4',
+    arena:scores.reduce((a,c)=>a+c,0)+' / 12'
+  };
+
+  $('certOutName').textContent=name;
+  $('certTrack').textContent=certData.track;
+  $('certDate').textContent=date+(period?' · Period '+period:'');
+  $('certStats').innerHTML=
+    '<div><b>'+certData.quiz+'</b><span>Video check</span></div>'+
+    '<div><b>'+certData.moat+'</b><span>Durability</span></div>'+
+    '<div><b>'+certData.arena+'</b><span>Arena defense</span></div>';
+  $('certCard').classList.add('show');
+  $('certSaveBtn').disabled=false;$('certSaveBtn').style.opacity='1';
+  $('certCard').scrollIntoView({behavior:'smooth',block:'center'});
+  flash('Certificate issued — '+certData.track+'.');
+}
+
+async function saveCert(){
+  if(!certData){flash('Issue the certificate first.');return;}
+  if(document.fonts&&document.fonts.ready){try{await document.fonts.ready;}catch(e){}}
+  const W=1200,H=850,S=2;
+  const c=document.createElement('canvas');
+  c.width=W*S;c.height=H*S;
+  const x=c.getContext('2d');x.scale(S,S);
+
+  const g=x.createRadialGradient(W/2,60,40,W/2,60,900);
+  g.addColorStop(0,'#1B3A60');g.addColorStop(1,'#08152B');
+  x.fillStyle=g;x.fillRect(0,0,W,H);
+
+  x.strokeStyle='#C8A44D';x.lineWidth=3;x.strokeRect(22,22,W-44,H-44);
+  x.strokeStyle='rgba(200,164,77,.4)';x.lineWidth=1;x.strokeRect(34,34,W-68,H-68);
+
+  const mid=W/2;
+  const ctr=(t,f,col,y)=>{x.font=f;x.fillStyle=col;x.textAlign='center';x.fillText(t,mid,y);};
+  const track=(t,f,col,y,sp)=>{ // letter-spaced centered text
+    x.font=f;x.fillStyle=col;x.textAlign='left';
+    const w=t.split('').reduce((a,ch)=>a+x.measureText(ch).width+sp,0)-sp;
+    let px=mid-w/2;
+    t.split('').forEach(ch=>{x.fillText(ch,px,y);px+=x.measureText(ch).width+sp;});
+  };
+
+  track('AP BUSINESS WITH PERSONAL FINANCE','600 13px "IBM Plex Mono", monospace','#C8A44D',96,3.4);
+  track('CERTIFICATE OF COMPLETION','600 13px "IBM Plex Mono", monospace','#9DB0C7',124,3.4);
+
+  x.strokeStyle='rgba(200,164,77,.45)';x.beginPath();
+  x.moveTo(mid-70,152);x.lineTo(mid+70,152);x.stroke();
+
+  ctr('This certifies that','italic 400 19px "IBM Plex Sans", sans-serif','#9DB0C7',214);
+
+  // name, shrunk to fit
+  let ns=64;x.font='700 '+ns+'px "Playfair Display", Georgia, serif';
+  while(x.measureText(certData.name).width>W-200&&ns>28){ns-=2;x.font='700 '+ns+'px "Playfair Display", Georgia, serif';}
+  ctr(certData.name,'700 '+ns+'px "Playfair Display", Georgia, serif','#E8C874',258);
+  const nw=Math.min(x.measureText(certData.name).width+80,W-160);
+  x.strokeStyle='rgba(200,164,77,.5)';x.beginPath();
+  x.moveTo(mid-nw/2,258+ns+16);x.lineTo(mid+nw/2,258+ns+16);x.stroke();
+
+  ctr('has completed the strategy activity','italic 400 19px "IBM Plex Sans", sans-serif','#9DB0C7',372);
+  ctr('The Edge','700 44px "Playfair Display", Georgia, serif','#F2EDE3',408);
+  track('COMPETITIVE ADVANTAGE','400 13px "IBM Plex Mono", monospace','#9DB0C7',470,4.2);
+
+  // track pill
+  x.font='600 15px "IBM Plex Mono", monospace';
+  const tw=x.measureText(certData.track.toUpperCase()).width+7*certData.track.length+56;
+  const px0=mid-tw/2,py0=508;
+  x.strokeStyle='rgba(200,164,77,.55)';x.lineWidth=1;
+  if(x.roundRect){x.beginPath();x.roundRect(px0,py0,tw,42,21);x.stroke();}
+  else x.strokeRect(px0,py0,tw,42);
+  track(certData.track.toUpperCase(),'600 15px "IBM Plex Mono", monospace','#C8A44D',py0+27,3.6);
+
+  // stats
+  const stats=[['Video check',certData.quiz],['Durability',certData.moat],['Arena defense',certData.arena]];
+  stats.forEach((s,i)=>{
+    const sx=mid+(i-1)*230;
+    x.textAlign='center';
+    x.font='700 34px "Playfair Display", Georgia, serif';x.fillStyle='#F2EDE3';
+    x.fillText(s[1],sx,642);
+    x.font='400 12px "IBM Plex Mono", monospace';x.fillStyle='#6D82A0';
+    x.fillText(s[0].toUpperCase(),sx,668);
+    if(i<2){x.strokeStyle='rgba(157,176,199,.22)';x.beginPath();x.moveTo(sx+115,608);x.lineTo(sx+115,676);x.stroke();}
+  });
+
+  x.strokeStyle='#173253';x.lineWidth=1;x.beginPath();
+  x.moveTo(80,716);x.lineTo(W-80,716);x.stroke();
+
+  // seal
+  const cx=150,cy=780;
+  x.strokeStyle='#C8A44D';x.lineWidth=2.5;
+  x.beginPath();x.arc(cx,cy,46,0,7);x.stroke();
+  x.strokeStyle='rgba(200,164,77,.4)';x.lineWidth=1;
+  x.beginPath();x.arc(cx,cy,38,0,7);x.stroke();
+  x.textAlign='center';x.fillStyle='#C8A44D';
+  x.font='400 20px serif';x.fillText('★',cx,cy-2);
+  x.font='500 9px "IBM Plex Mono", monospace';x.fillText('AP · BPF',cx,cy+20);
+
+  // signature
+  x.strokeStyle='rgba(200,164,77,.45)';x.lineWidth=1;
+  x.beginPath();x.moveTo(W-460,784);x.lineTo(W-80,784);x.stroke();
+  x.textAlign='right';
+  x.font='500 11px "IBM Plex Mono", monospace';x.fillStyle='#9DB0C7';
+  x.fillText('INSTRUCTOR',W-80,802);
+  x.fillStyle='#6D82A0';
+  x.fillText(certData.date.toUpperCase()+(certData.period?' · PERIOD '+certData.period:''),W-80,822);
+
+  c.toBlob(b=>{
+    if(!b){flash('Badge export failed. Try Save as image on the response sheet instead.');return;}
+    const url=URL.createObjectURL(b);
+    const a=document.createElement('a');
+    a.href=url;
+    a.download='the-edge-certificate-'+certData.name.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'.png';
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),4000);
+    flash('Badge saved. On a phone, check Downloads or Photos.');
+  },'image/png');
+}
+
+function flash(msg){
+  const n=document.createElement('div');
+  n.textContent=msg;
+  n.style.cssText='position:fixed;bottom:26px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--navy-950);font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;padding:13px 22px;border-radius:3px;z-index:200;max-width:90vw;text-align:center';
+  document.body.appendChild(n);setTimeout(()=>n.remove(),2600);
+}
+
+/* ---------- progress ---------- */
+function bump(){
+  let done=0;const total=22;
+  for(let i=1;i<=3;i++){if(document.querySelector('.pick[data-duel="'+i+'"].on'))done++;}
+  ['bell1','bell2','bell3','w1','w2','cv1','cv2','cv3','cv4','x1','x2','x3','x4'].forEach(id=>{
+    if($(id)&&$(id).value.trim())done++;
+  });
+  done+=Math.min(answered,6)/6*3;
+  if(claim)done++;
+  if(window._card)done++;
+  $('progressBar').style.width=Math.min(100,Math.round(done/total*100))+'%';
+}
+document.querySelectorAll('textarea,input[type=text]').forEach(el=>el.addEventListener('input',bump));
+bump();
+</script>
+</body>
+</html>
